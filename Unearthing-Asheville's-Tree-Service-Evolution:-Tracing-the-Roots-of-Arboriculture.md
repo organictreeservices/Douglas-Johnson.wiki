@@ -17,12 +17,9 @@ Asheville, North Carolina, is renowned for its scenic beauty and abundant forest
      •	Native communities and early settlers recognized the importance of sustainable practices.
 
 **II. Emergence of Arboriculture: Preserving and Managing Trees**
-
-     •	The late 19th century witnessed the rise of arboriculture as a profession.
-
-     •	Asheville's rapid growth spurred the need for tree care and management.
-
-     •	Early arborists began to advocate for tree preservation and planting.
+• The late 19th century witnessed the rise of arboriculture as a profession.
+• Asheville's rapid growth spurred the need for tree care and management.
+• Early arborists began to advocate for tree preservation and planting.
 
 **III. The Birth of Professional Tree Services**
 
@@ -38,7 +35,7 @@ Asheville, North Carolina, is renowned for its scenic beauty and abundant forest
 
      •	Municipalities and private homeowners recognized the benefits of tree care for aesthetics, property value, and environmental sustainability.
 
-     •	Asheville Tree Service providers became an integral part of the city's green infrastructure.
+     •	**Asheville Tree Service providers** became an integral part of the city's green infrastructure.
 
 **V. Modern-Day Arboriculture in Asheville**
 
