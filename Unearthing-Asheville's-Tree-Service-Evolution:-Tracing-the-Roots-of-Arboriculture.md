@@ -1,6 +1,6 @@
 **_Summary: Embark on a historical journey to discover the evolution of tree services in Asheville, NC._** 
 
-![image](https://qph.cf2.quoracdn.net/main-qimg-4467bff49e3c148d06256850a402d3e9)](https://organictreeservices.com/)
+[![](https://qph.cf2.quoracdn.net/main-qimg-4467bff49e3c148d06256850a402d3e9)](https://organictreeservices.com/)
 
 Embark on a historical journey to discover the evolution of tree services in Asheville, NC. From humble beginnings to modern-day expertise, explore the transformation of arboriculture in this vibrant city.
 
