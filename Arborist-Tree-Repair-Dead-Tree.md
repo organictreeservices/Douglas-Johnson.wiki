@@ -1,2 +1,3 @@
 Are you looking for an [**arborist for tree repair or a dead tree**](https://organictreeservices.com/how-to-organically-service-trees.php)? We make much effort to improve your trees' durability and aesthetic appeal through timely and natural intervention. We are specialists in solar panel enhancement and view-enhancing pruning.
+
 [![](https://organictreeservices.com/assets/images/content/before-tree-trim.jpg)](https://organictreeservices.com/how-to-organically-service-trees.php)
